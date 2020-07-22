@@ -2,6 +2,9 @@
 📝 [Algorithms/animal-sort/animalSort.test.js](https://github.com/koushikmohan1996/js-algo-practice/tree/dd48a257faed5adcaa2b1f0421a746ecc5127aa1/Algorithms/animal-sort/animalSort.test.js)
 * 📎 **animalSort**
   * `should return empty array if empty array is passed in`
+
+  > Here goes user documentation for a test. On update this documentation part should be kept for this test. We can use ">" to detect all places where user added their documentation and detect the corresponding test above using 📎 and 📝 emoji to find suite & file.
+
   * `should return a sorted array of animal objects by their number of legs`
   * `should also return sorted names of animals with same number of legs`
 
